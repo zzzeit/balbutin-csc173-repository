@@ -188,6 +188,3 @@ numpy
 [3] de Venâncio, P. V. A. B., et al. "D-Fire: an image data set for fire and smoke detection," Gaia Solutions on Demand. https://github.com/gaiasd/DFireDataset  
 [4] Catargiu, C., Cleju, N., and Ciocoiu, I. B. "A Comparative Performance Evaluation of YOLO-Type Detectors on a New Open Fire and Smoke Dataset," *Sensors*, 2024. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11398105/  
 [5] "Evaluating YOLOv9, YOLOv10 and YOLOv11 for smoke and fire detection," *Fire* (MDPI), 2025. https://www.mdpi.com/2571-6255/8/1/26
-
-## GitHub Pages
-View this project site: [https://zzzeit.github.io/balbutin-csc173-repository/final-project/](https://zzzeit.github.io/balbutin-csc173-repository/final-project/)
